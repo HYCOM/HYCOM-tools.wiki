@@ -14,7 +14,7 @@
 **echo2**			echo arguments to stderr (softlink)   
 **echo2.c**			source code for echo2_machinetype   
 
-**hycom2raw** 		Outputs a raw copy of a HYCOM ".a" file (softlink)
+**hycom2raw** 		Outputs a raw copy of a HYCOM ".a" file (softlink)   
 **hycom2raw.F**		source code for hycom2raw_machinetype
 
 **hycom_bandmask**		Masks fields that are between bl and bh (softlink)    
