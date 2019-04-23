@@ -1,5 +1,7 @@
-## Domain-independent source code for interpolation of NRL (Naval Research 
-## Laboratory) format wind/flux files on "native" grid to HYCOM model grid.
+## Domain-independent source code for interpolation of NRL (Naval Research Laboratory) format wind/flux files on "native" grid to HYCOM model grid.
+
+HYCOM-tools/force/src
+
 
 All programs read regional.grid.b at run-time to get idm and jdm for the 
 particular region being processed.  They may also read regional.grid.a to
@@ -8,7 +10,8 @@ find the grid location.
 The Makefile is configured to key on ../../config/$(ARCH)_setup for
 machine-dependent definitions, see the [Config Setup](https://github.com/HYCOM/HYCOM-tools/wiki/Config-Setup) wiki page.  When 
 running on (say) a Linux PC, ARCH is "intel*" and an individual make 
-command for gfortran might be:  make zero ARCH=intelGF >& Make_zero.log
+command for gfortran might be:   
+`make zero ARCH=intelGF >& Make_zero.log`   
 
 Typically all executables are created just once by editing Make_all.src 
 for the correct ARCH and then issuing the command csh Make_all.csh.
