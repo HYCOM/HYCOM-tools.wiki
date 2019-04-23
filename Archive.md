@@ -14,7 +14,7 @@ All programs read regional.grid.b at run-time to get idm and jdm for the
 particular region being processed.
 
 The Makefile is configured to key on ../../config/$(ARCH)_setup for
-machine-dependent definitions, see Config Setup wiki page.  When 
+machine-dependent definitions, see the [Config Setup](https://github.com/HYCOM/HYCOM-tools/wiki/Config-Setup) wiki page.  When 
 running on (say) a Linux PC, ARCH is "intel" and an individual make 
 command might be:  make hycomproc ARCH=intel >& Make_hycomproc
 
@@ -22,7 +22,7 @@ Typically all (non-netCDF) executables are created just once by editing
 Make_all.src for the correct ARCH and then issuing the command 
 csh Make_all.csh.
 
-Executables that use the netCDF library (version 3.5) are created just 
+Executables that use the netCDF library (version 4.x) are created just 
 once by editing HYCOM-tools/Make_ncdf.src for the correct root directory and then 
 issuing the command  csh Make_ncdf.csh.  The netCDF library is at:
     http://www.unidata.ucar.edu/packages/netcdf/
