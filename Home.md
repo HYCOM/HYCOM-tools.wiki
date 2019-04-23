@@ -15,22 +15,22 @@ clone directly into ~/HYCOM-tools:
 
 git clone --recursive https://github.com/HYCOM/HYCOM-tools.git ~/HYCOM-tools
 
-and then (optionally) softlink to ALL:
-ln -s ~/HYCOM-tools     ~/hycom/ALL
-ln -s ~/HYCOM-tools/MPI ~/hycom/ALLmpi
+and then (optionally) softlink to ALL:  
+ln -s ~/HYCOM-tools     ~/hycom/ALL   
+ln -s ~/HYCOM-tools/MPI ~/hycom/ALLmpi   
 
-or on a Crays:
-ln -s ~/HYCOM-tools     ~/hycom/ALLcnl
-ln -s ~/HYCOM-tools/MPI ~/hycom/ALLmpi
-ln -s ~/HYCOM-tools/ALT ~/hycom/ALL
-ln -s ~/HYCOM-tools/ALT ~/hycom/ALLgnu
+or on a Crays:   
+ln -s ~/HYCOM-tools     ~/hycom/ALLcnl   
+ln -s ~/HYCOM-tools/MPI ~/hycom/ALLmpi   
+ln -s ~/HYCOM-tools/ALT ~/hycom/ALL   
+ln -s ~/HYCOM-tools/ALT ~/hycom/ALLgnu   
 
 Many programs read regional.grid.b at run-time to get idm and jdm for the 
 particular region being processed.  They may also read regional.grid.a to
 find the grid location.
 
 The \*/src/Makefiles are configured to key on ../../config/$(ARCH)_setup 
-for machine-dependent definitions, see config/README.tools.config.  When 
+for machine-dependent definitions, see the [Config Setup](https://github.com/HYCOM/HYCOM-tools/wiki/Config-Setup) wiki page.  When 
 running on (say) a Linux PC, ARCH is "intel\*" and an individual make 
 command for gfortran might be:  make zero ARCH=intelGF >& Make_zero.log
 
