@@ -1,5 +1,7 @@
 ## Domain-independent source code for modifying HYCOM archive files, and for converting them to other file formats.
 
+HYCOM-tools/archive/src
+
 Some common source files are hardlinked to those in HYCOM-tools/libsrc.  
 Replicating these files in all source directories avoids issues with 
 compiler-dependent module processing.
