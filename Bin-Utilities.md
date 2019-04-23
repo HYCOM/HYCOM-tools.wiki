@@ -1,6 +1,6 @@
  ##                             HYCOM UTILITIES
 
-	---  bin directory should be included in user's primary PATH ---
+	---  HYCOM-tools/bin directory should be included in user's primary PATH ---
 
 ***
 
