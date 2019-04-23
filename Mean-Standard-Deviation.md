@@ -1,5 +1,4 @@
-## Domain-independent source code for forming the mean or mean-squared or 
-## standard deviation of a sequence of archive files.
+## Domain-independent source code for forming the mean or mean-squared or standard deviation of a sequence of archive files.
 
 HYCOM-tools/meanstd/src/ 
 
@@ -9,7 +8,8 @@ particular region being processed.
 The Makefile is configured to key on ../../config/$(ARCH)_setup for
 machine-dependent definitions, see the [Config Setup](https://github.com/HYCOM/HYCOM-tools/wiki/Config-Setup) wiki page.  When 
 running on (say) a Linux PC, ARCH is "intel*" and an individual make 
-command for gfortran might be:  make hycom_mean ARCH=intelGF >& Make_hycom_mean.log
+command for gfortran might be:   
+ ``make hycom_mean ARCH=intelGF >& Make_hycom_mean.log``
 
 Typically all executables are created just once by editing Make_all.src 
 for the correct ARCH and then issuing the command csh Make_all.csh.
