@@ -17,7 +17,8 @@ particular region being processed.
 The Makefile is configured to key on ../../config/$(ARCH)_setup for
 machine-dependent definitions, see the [Config Setup](https://github.com/HYCOM/HYCOM-tools/wiki/Config-Setup) wiki page.  When 
 running on (say) a Linux PC, ARCH is "intel" and an individual make 
-command might be:  make hycomproc ARCH=intel >& Make_hycomproc
+command might be:   
+`make hycomproc ARCH=intel >& Make_hycomproc`   
 
 Typically all (non-netCDF) executables are created just once by editing 
 Make_all.src for the correct ARCH and then issuing the command 
