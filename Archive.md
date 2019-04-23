@@ -1,5 +1,4 @@
-## Domain-independent source code for modifying HYCOM archive files, and 
-## for converting them to other file formats.
+## Domain-independent source code for modifying HYCOM archive files, and for converting them to other file formats.
 
 Some common source files are hardlinked to those in HYCOM-tools/libsrc.  
 Replicating these files in all source directories avoids issues with 
