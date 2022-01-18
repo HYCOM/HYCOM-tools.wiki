@@ -70,3 +70,6 @@ A subsequent csh Make_all.csh (or make all) and csh Make_ncdf.csh (if
 necessary) builds all executables from scratch.  Issuing the command 
 csh Make_clean.csh in the HYCOM-tools root directory runs Make clean in 
 each */src directory.
+
+Any questions about how to do things: [Questions](https://github.com/HYCOM/HYCOM-tools/wiki/Questions%3F)
+
