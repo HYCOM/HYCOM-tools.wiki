@@ -1,4 +1,4 @@
-Questions related to errors when compiling or executing should be post in the HYCOM forum:
+Questions related to errors when compiling or executing should be posted on the HYCOM forum:
 
 http://groups.google.com/a/hycom.org/group/forum/ 
 
